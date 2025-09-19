@@ -1,0 +1,7 @@
+{
+  "css.lint.vendorPrefix": "ignore",
+  "files.associations": {
+    "*.uss": "css"
+  },
+  "css.customData": ["./.vscode/unity.uss.json"]
+}

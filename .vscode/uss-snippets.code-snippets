@@ -1,0 +1,102 @@
+{
+  "Background Image Tint Color": {
+    "prefix": "-unity-background-image-tint-color",
+    "body": "-unity-background-image-tint-color: ${1:<color>};",
+    "description": "Tinting color for the element's backgroundImage."
+  },
+  "Background Scale Mode": {
+    "prefix": "-unity-background-scale-mode",
+    "body": "-unity-background-scale-mode: ${1|stretch-to-fill,scale-and-crop,scale-to-fit|};",
+    "description": "Background image scaling in the element's box."
+  },
+  "Slice Left": {
+    "prefix": "-unity-slice-left",
+    "body": "-unity-slice-left: ${1:<integer>};",
+    "description": "Size of the 9-slice's left edge when painting an element's background image."
+  },
+  "Slice Top": {
+    "prefix": "-unity-slice-top",
+    "body": "-unity-slice-top: ${1:<integer>};",
+    "description": "Size of the 9-slice's top edge when painting an element's background image."
+  },
+  "Slice Right": {
+    "prefix": "-unity-slice-right",
+    "body": "-unity-slice-right: ${1:<integer>};",
+    "description": "Size of the 9-slice's right edge when painting an element's background image."
+  },
+  "Slice Bottom": {
+    "prefix": "-unity-slice-bottom",
+    "body": "-unity-slice-bottom: ${1:<integer>};",
+    "description": "Size of the 9-slice's bottom edge when painting an element's background image."
+  },
+  "Slice Scale": {
+    "prefix": "-unity-slice-scale",
+    "body": "-unity-slice-scale: ${1:<length>};",
+    "description": "Scale applied to an element's slices."
+  },
+  "Slice Type": {
+    "prefix": "-unity-slice-type",
+    "body": "-unity-slice-type: ${1|sliced,tiled|};",
+    "description": "Specifies the type of slicing."
+  },
+  "Overflow Clip Box": {
+    "prefix": "-unity-overflow-clip-box",
+    "body": "-unity-overflow-clip-box: ${1|padding-box,content-box|};",
+    "description": "Specifies which box the element content is clipped against."
+  },
+  "Paragraph Spacing": {
+    "prefix": "-unity-paragraph-spacing",
+    "body": "-unity-paragraph-spacing: ${1:<length>};",
+    "description": "Increases or decreases the space between paragraphs."
+  },
+  "Font": {
+    "prefix": "-unity-font",
+    "body": "-unity-font: ${1:<resource>|<url>};",
+    "description": "Font to draw the element's text, defined as a Font object or URL."
+  },
+  "Font Definition": {
+    "prefix": "-unity-font-definition",
+    "body": "-unity-font-definition: ${1:<resource>|<url>};",
+    "description": "Font to draw the element's text, defined as a FontDefinition structure. Takes precedence over -unity-font."
+  },
+  "Font Style": {
+    "prefix": "-unity-font-style",
+    "body": "-unity-font-style: ${1|normal,italic,bold,bold-and-italic|};",
+    "description": "Font style and weight to draw the element's text."
+  },
+  "Text Align": {
+    "prefix": "-unity-text-align",
+    "body": "-unity-text-align: ${1|upper-left,middle-left,lower-left,upper-center,middle-center,lower-center,upper-right,middle-right,lower-right|};",
+    "description": "Horizontal and vertical text alignment in the element's box."
+  },
+  "Text Overflow Position": {
+    "prefix": "-unity-text-overflow-position",
+    "body": "-unity-text-overflow-position: ${1|start,middle,end|};",
+    "description": "The element's text overflow position."
+  },
+  "Text Outline Width": {
+    "prefix": "-unity-text-outline-width",
+    "body": "-unity-text-outline-width: ${1:<length>};",
+    "description": "Outline width of the text."
+  },
+  "Text Outline Color": {
+    "prefix": "-unity-text-outline-color",
+    "body": "-unity-text-outline-color: ${1:<color>};",
+    "description": "Outline color of the text."
+  },
+  "Text Outline": {
+    "prefix": "-unity-text-outline",
+    "body": "-unity-text-outline: ${1:<length>|<color>};",
+    "description": "Shorthand for outline width or color."
+  },
+  "Text Generator": {
+    "prefix": "-unity-text-generator",
+    "body": "-unity-text-generator: ${1|standard,advanced|};",
+    "description": "Text generator used for rendering text."
+  },
+  "Editor Text Rendering Mode": {
+    "prefix": "-unity-editor-text-rendering-mode",
+    "body": "-unity-editor-text-rendering-mode: ${1|standard,high-quality|};",
+    "description": "TextElement editor rendering mode."
+  }
+}

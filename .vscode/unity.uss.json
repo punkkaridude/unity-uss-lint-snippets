@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "properties": [
+    {
+      "name": "-unity-background-image-tint-color",
+      "description": "Tinting color for the element's backgroundImage.\n\nSyntax: <color>"
+    },
+    {
+      "name": "-unity-background-scale-mode",
+      "description": "Background image scaling in the element's box.\n\nSyntax: stretch-to-fill | scale-and-crop | scale-to-fit"
+    },
+    {
+      "name": "-unity-slice-left",
+      "description": "Size of the 9-slice's left edge when painting an element's background image.\n\nSyntax: <integer>"
+    },
+    {
+      "name": "-unity-slice-top",
+      "description": "Size of the 9-slice's top edge when painting an element's background image.\n\nSyntax: <integer>"
+    },
+    {
+      "name": "-unity-slice-right",
+      "description": "Size of the 9-slice's right edge when painting an element's background image.\n\nSyntax: <integer>"
+    },
+    {
+      "name": "-unity-slice-bottom",
+      "description": "Size of the 9-slice's bottom edge when painting an element's background image.\n\nSyntax: <integer>"
+    },
+    {
+      "name": "-unity-slice-scale",
+      "description": "Scale applied to an element's slices.\n\nSyntax: <length>"
+    },
+    {
+      "name": "-unity-slice-type",
+      "description": "Specifies the type of slicing.\n\nSyntax: sliced | tiled"
+    },
+    {
+      "name": "-unity-overflow-clip-box",
+      "description": "Specifies which box the element content is clipped against.\n\nSyntax: padding-box | content-box"
+    },
+    {
+      "name": "-unity-paragraph-spacing",
+      "description": "Increases or decreases the space between paragraphs.\n\nSyntax: <length>"
+    },
+    {
+      "name": "-unity-font",
+      "description": "Font to draw the element's text, defined as a Font object or URL.\n\nSyntax: <resource> | <url>"
+    },
+    {
+      "name": "-unity-font-definition",
+      "description": "Font to draw the element's text, defined as a FontDefinition structure. Takes precedence over -unity-font.\n\nSyntax: <resource> | <url>"
+    },
+    {
+      "name": "-unity-font-style",
+      "description": "Font style and weight to draw the element's text.\n\nSyntax: normal | italic | bold | bold-and-italic"
+    },
+    {
+      "name": "-unity-text-align",
+      "description": "Horizontal and vertical text alignment in the element's box.\n\nSyntax: upper-left | middle-left | lower-left | upper-center | middle-center | lower-center | upper-right | middle-right | lower-right"
+    },
+    {
+      "name": "-unity-text-overflow-position",
+      "description": "The element's text overflow position.\n\nSyntax: start | middle | end"
+    },
+    {
+      "name": "-unity-text-outline-width",
+      "description": "Outline width of the text.\n\nSyntax: <length>"
+    },
+    {
+      "name": "-unity-text-outline-color",
+      "description": "Outline color of the text.\n\nSyntax: <color>"
+    },
+    {
+      "name": "-unity-text-outline",
+      "description": "Shorthand for outline width or color.\n\nSyntax: <length> | <color>"
+    },
+    {
+      "name": "-unity-text-generator",
+      "description": "Text generator used for rendering text.\n\nSyntax: standard | advanced"
+    }
+  ]
+}
